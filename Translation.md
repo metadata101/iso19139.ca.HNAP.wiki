@@ -26,21 +26,21 @@ Internationalization of plugin contents is managed in the `plugin/iso19139.ca.HN
 
 The iso19139.ca.HNAP values above supplement and override the core-geonetwork `plugin/iso19139/loc/` contents:
 
-* [iso19139/loc/fre](https://github.com/geonetwork/core-geonetwork/tree/main/schemas/iso19139/src/main/plugin/iso19139/loc/eng)
-* [iso19139/loc/fre/labels.xml](https://github.com/geonetwork/core-geonetwork/tree/main/schemas/iso19139/src/main/plugin/iso19139/loc/eng/labels.xml)
-* [iso19139/loc/fre](https://github.com/geonetwork/core-geonetwork/tree/main/schemas/iso19139/src/main/plugin/iso19139/loc/eng)
+* [iso19139/loc/eng](https://github.com/geonetwork/core-geonetwork/tree/main/schemas/iso19139/src/main/plugin/iso19139/loc/eng)
+* [iso19139/loc/eng/labels.xml](https://github.com/geonetwork/core-geonetwork/tree/main/schemas/iso19139/src/main/plugin/iso19139/loc/eng/labels.xml)
+* [iso19139/loc/eng/strings.xml](https://github.com/geonetwork/core-geonetwork/tree/main/schemas/iso19139/src/main/plugin/iso19139/loc/eng/strings.xml)
 
 * [iso19139/loc/fre](https://github.com/geonetwork/core-geonetwork/tree/main/schemas/iso19139/src/main/plugin/iso19139/loc/fre)
 * [iso19139/loc/fre/labels.xml](https://github.com/geonetwork/core-geonetwork/tree/main/schemas/iso19139/src/main/plugin/iso19139/loc/fre/labels.xml)
-* [iso19139/loc/fre](https://github.com/geonetwork/core-geonetwork/tree/main/schemas/iso19139/src/main/plugin/iso19139/loc/fre)
+* [iso19139/loc/fre/strings.xml](https://github.com/geonetwork/core-geonetwork/tree/main/schemas/iso19139/src/main/plugin/iso19139/loc/fre/strings.xml)
 
 ## Presentation of values
 
 * [iso19139.ca.HNAP/loc/eng/codelists.xml](https://github.com/metadata101/iso19139.ca.HNAP/blob/3.12.x/src/main/plugin/iso19139.ca.HNAP/loc/eng/codelists.xml)
-* [iso19139/src/main/plugin/iso19139/loc/eng/codelists.xml](https://github.com/geonetwork/core-geonetwork/blob/main/schemas/iso19139/src/main/plugin/iso19139/loc/eng/codelists.xml)
+* [iso19139/loc/eng/codelists.xml](https://github.com/geonetwork/core-geonetwork/blob/main/schemas/iso19139/src/main/plugin/iso19139/loc/eng/codelists.xml)
 
 * [iso19139.ca.HNAP/loc/fre/codelists.xml](https://github.com/metadata101/iso19139.ca.HNAP/blob/3.12.x/src/main/plugin/iso19139.ca.HNAP/loc/fre/codelists.xml)
-* [iso19139/src/main/plugin/iso19139/loc/fre/codelists.xml](https://github.com/geonetwork/core-geonetwork/blob/main/schemas/iso19139/src/main/plugin/iso19139/loc/fre/codelists.xml)
+* [iso19139/loc/fre/codelists.xml](https://github.com/geonetwork/core-geonetwork/blob/main/schemas/iso19139/src/main/plugin/iso19139/loc/fre/codelists.xml)
 
 These definitions are formally defined by a third-party, however if using war-overlay technique you may wish to customize these descriptions with additional clarifications for your organization.
 
