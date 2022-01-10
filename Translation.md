@@ -14,7 +14,7 @@ Although small corrections like this are non-functional you are asked to respect
 
 ## Translation of plugin labels and tooltips
 
-Internationalization of plugin contents is managed in the `plugin/iso19139.ca.HNAP` folder:
+Internationalization of plugin contents is managed in the `plugin/iso19139.ca.HNAP/loc` folder:
 
 * [iso19139.ca.HNAP/loc/eng](https://github.com/metadata101/iso19139.ca.HNAP/tree/3.12.x/src/main/plugin/iso19139.ca.HNAP/loc/eng)
 * [iso19139.ca.HNAP/loc/eng/labels.xml](https://github.com/metadata101/iso19139.ca.HNAP/blob/3.12.x/src/main/plugin/iso19139.ca.HNAP/loc/eng/labels.xml)
@@ -24,7 +24,7 @@ Internationalization of plugin contents is managed in the `plugin/iso19139.ca.HN
 * [iso19139.ca.HNAP/loc/fre/labels.xml](https://github.com/metadata101/iso19139.ca.HNAP/blob/3.12.x/src/main/plugin/iso19139.ca.HNAP/loc/fre/labels.xml)
 * [iso19139.ca.HNAP/loc/fre/strings.xml](https://github.com/metadata101/iso19139.ca.HNAP/blob/3.12.x/src/main/plugin/iso19139.ca.HNAP/loc/fre/strings.xml)
 
-Also makes use of core-geonetwork `plugin/iso19139/loc/` contents:
+The iso19139.ca.HNAP values above supplement and override the core-geonetwork `plugin/iso19139/loc/` contents:
 
 * [iso19139/loc/fre](https://github.com/geonetwork/core-geonetwork/tree/main/schemas/iso19139/src/main/plugin/iso19139/loc/eng)
 * [iso19139/loc/fre/labels.xml](https://github.com/geonetwork/core-geonetwork/tree/main/schemas/iso19139/src/main/plugin/iso19139/loc/eng/labels.xml)
@@ -46,6 +46,6 @@ These definitions are formally defined by a third-party, however if using war-ov
 
 ## Translation of error messages and warnings 
 
-* Check `loc` folder above for `schematron-rules` files containing error messages and warnings
+* Check `loc` folders above for `schematron-rules` files containing error messages and warnings
 
 
